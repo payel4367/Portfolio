@@ -7,31 +7,38 @@
 <meta name="robots" content="noindex">
 <script>(function(){var t="light";try{var v=sessionStorage.getItem("pg-theme");if(v==="dark"||v==="light")t=v}catch(e){}document.documentElement.setAttribute("data-theme",t)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root{--bg:#EEF3F9;--card:#fff;--ink:#12263A;--mut:#6B7B8C;--acc:#1F6FDB;--line:rgba(18,38,58,.12)}
 :root[data-theme="dark"]{--bg:#06112c;--card:#101C40;--ink:#E8EEF7;--mut:#9AA8BE;--acc:#F0B44C;--line:rgba(255,255,255,.14)}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%}
-body{min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,-apple-system,sans-serif;display:flex;flex-direction:column}
+body{min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);font-family:Instrument Sans,system-ui,-apple-system,sans-serif;display:flex;flex-direction:column}
 .top{display:flex;justify-content:space-between;align-items:center;padding:calc(20px + env(safe-area-inset-top,0px)) clamp(18px,4vw,48px) 0}
-.top a{color:var(--ink);text-decoration:none}.brand{font:400 30px/1 "Instrument Serif",Georgia,serif}.brand i{font-style:normal;color:var(--acc)}
-.back{font:600 14px Manrope,sans-serif;opacity:.8}
+.top a{color:var(--ink);text-decoration:none}.brand{font:400 30px/1 Bricolage Grotesque,Georgia,serif}.brand i{font-style:normal;color:var(--acc)}
+.back{font:600 14px Instrument Sans,sans-serif;opacity:.8}
 main{flex:1;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px 16px 60px}
 .box{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px 28px 28px;text-align:center;box-shadow:0 40px 80px -50px rgba(8,30,70,.5)}
 .lk{width:58px;height:58px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc)}
 .lk svg{width:26px;height:26px}
 .hide{display:inline-block;filter:blur(8px);user-select:none;-webkit-user-select:none}
-h1{margin:0;font:400 34px/1.05 "Instrument Serif",Georgia,serif}h1 em{color:var(--acc)}
+h1{margin:0;font:400 34px/1.05 Bricolage Grotesque,Georgia,serif}h1 em{color:var(--acc)}
 p{margin:12px auto 22px;max-width:30ch;color:var(--mut);font-size:15px;line-height:1.55}
 :root:not([data-theme="dark"]) p{color:#3B4B5C}
 form{display:flex;gap:8px}
-input{flex:1;min-width:0;width:100%;height:50px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:0 20px;font:500 16px Manrope,system-ui,sans-serif;letter-spacing:.02em;outline:none}
+input{flex:1;min-width:0;width:100%;height:50px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:0 20px;font:500 16px Instrument Sans,system-ui,sans-serif;letter-spacing:.02em;outline:none}
 input:focus{border-color:var(--acc)}
-button{height:50px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:var(--card);font:600 15px Manrope,sans-serif;cursor:pointer}
+button{height:50px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:var(--card);font:600 15px Instrument Sans,sans-serif;cursor:pointer}
 button:disabled{opacity:.6}
 .err{min-height:20px;margin-top:12px;font-size:13.5px;color:#e0445e}
 .shake{animation:sh .4s}@keyframes sh{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
 </style>
+<style id="font-pair">
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans-italic.woff2) format('woff2')}
+</style>
+<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <header class="top"><a class="brand" href="/">Payel<i>.</i></a><a class="back" href="/#work">← All work</a></header>
@@ -62,5 +69,11 @@ button:disabled{opacity:.6}
     .catch(function(){go.disabled=false;go.textContent='Unlock';err.textContent='That’s not the right password.';box.classList.remove('shake');void box.offsetWidth;box.classList.add('shake');pw.select()})});
 })();
 </script>
+<style id="font-pair-tune">
+/* Bricolage Grotesque has no italic: keep accents upright instead of faking a slant */
+html{font-synthesis-style:none}
+html body h1,html body h2,html body h3{font-weight:600!important;letter-spacing:-.035em!important}
+html body h1 em,html body h2 em,html body h3 em{font-style:normal!important;font-weight:600!important}
+</style>
 </body>
 </html>
