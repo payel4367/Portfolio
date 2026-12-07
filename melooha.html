@@ -10,10 +10,10 @@ top();document.addEventListener('DOMContentLoaded',top);addEventListener('load',
 <title>Melooha · Payel Ghosh</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400..700&family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root{--canvas:#fff;--soft:#EEF5FC;--ink:#12263A;--muted:#55687A;--line:#E1E9F1;--payel:#1F6FDB;--deep:#1659B8;--gold:#F0B44C;--leaf:#2F6B45;
---display:Bricolage Grotesque,Georgia,serif;--font:Instrument Sans,system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;--ease:cubic-bezier(.16,1,.3,1);color-scheme:light}
+--display:'Instrument Serif',Georgia,serif;--font:Manrope,system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace;--ease:cubic-bezier(.16,1,.3,1);color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--canvas);color:var(--ink);font:400 18px/1.65 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -229,7 +229,7 @@ body.quick .glance{outline:none}
 .proto-wrap{margin-top:clamp(56px,7vw,88px);padding:clamp(20px,3vw,36px);border-radius:32px;background:linear-gradient(160deg,#F3F6FB,#E4EAF5)}
 .proto-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:22px}
 .proto-head h3{font-size:clamp(24px,2.4vw,32px);font-weight:600;margin-top:8px}
-.proto{--pb:#4C73BF;--pc:#4FC4C4;position:relative;background:#fff;border-radius:20px;box-shadow:0 40px 80px -50px rgba(16,26,45,.5);padding:22px;font-family:Instrument Sans,var(--font);color:#101935;overflow:hidden}
+.proto{--pb:#4C73BF;--pc:#4FC4C4;position:relative;background:#fff;border-radius:20px;box-shadow:0 40px 80px -50px rgba(16,26,45,.5);padding:22px;font-family:Manrope,var(--font);color:#101935;overflow:hidden}
 .pt-top{display:flex;justify-content:space-between;align-items:center}.pt-top b{font-size:22px}
 .pt-user{display:flex;align-items:center;gap:8px;font-size:14px;color:#4B5563}.pt-user i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#E4EAF5;color:#32508C;font-style:normal;font-weight:700;font-size:12px}
 .pt-sub{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px;font-size:13.5px;color:#4B5563}
@@ -258,7 +258,7 @@ body.quick .glance{outline:none}
 .pt-modal{position:absolute;inset:0;background:rgba(16,25,53,.35);display:grid;place-items:center;padding:16px}
 .pt-modal[hidden]{display:none}
 .pt-dlg{width:min(380px,100%);background:#fff;border-radius:16px;padding:22px;box-shadow:0 30px 60px -20px rgba(16,26,45,.5)}
-.pt-dlg h4{font-family:Instrument Sans,var(--font);font-size:19px;letter-spacing:0}.pt-dlg p{font-size:14px;color:#4B5563;margin-top:4px}
+.pt-dlg h4{font-family:Manrope,var(--font);font-size:19px;letter-spacing:0}.pt-dlg p{font-size:14px;color:#4B5563;margin-top:4px}
 .pt-dlg label{display:grid;gap:6px;margin-top:14px;font-size:13px;font-weight:600;color:#4B5563}
 .pt-dlg select{font:inherit;font-size:14px;padding:10px;border:1px solid #D1D5DB;border-radius:10px;color:#101935}
 .pt-act{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.pt-act button{all:unset;cursor:pointer;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px}
@@ -715,7 +715,7 @@ body.quick .lane ol{display:none}
 @media (max-width:640px){.dfs{grid-template-columns:1fr!important;grid-template-rows:auto auto!important;align-content:center;gap:14px!important}.fs-duo{padding-right:12%}.fs-duo .fs-phone{height:96%!important}.fs-plat{display:none}}
 
 /*FONT-SITE*/
-:root{--display:Bricolage Grotesque,Georgia,serif!important;--serif:Bricolage Grotesque,Georgia,serif!important}
+:root{--display:'Instrument Serif',Georgia,serif!important;--serif:'Instrument Serif',Georgia,serif!important}
 html{font-synthesis-weight:none}
 /*/FONT-SITE*/
 /*UI-B*/
@@ -913,13 +913,6 @@ main,.hero{position:relative;z-index:1}
 @media (hover:none){.film.started.playing .film-pp{opacity:0}.film.started.playing .film-stage.tap .film-pp{opacity:1;transform:scale(1)}}
 .film.started:not(.ended) .film-play{opacity:0!important;pointer-events:none!important}
 </style>
-<style id="font-pair">
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/bricolage-grotesque.woff2) format('woff2')}
-@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans.woff2) format('woff2')}
-@font-face{font-family:'Instrument Sans';font-style:italic;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans-italic.woff2) format('woff2')}
-</style>
-<link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <div class="hbg" id="hbg" aria-hidden="true"></div>
@@ -1734,10 +1727,10 @@ const show=b=>{if(!mq.matches||!b)return;const tr=t.getBoundingClientRect(),br=b
 new MutationObserver(ms=>{ms.forEach(m=>{if(m.type==='attributes'&&m.target.classList&&m.target.classList.contains('on'))show(m.target)});upd()}).observe(t,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
 setTimeout(upd,300);addEventListener('load',upd)})();</script>
 <style id="font-pair-tune">
-/* Bricolage Grotesque has no italic: keep accents upright instead of faking a slant */
-html{font-synthesis-style:none}
-html body h1,html body h2,html body h3{font-weight:600!important;letter-spacing:-.035em!important}
-html body h1 em,html body h2 em,html body h3 em{font-style:normal!important;font-weight:600!important}
+/* Instrument Serif comes in one weight: never fake-bold it */
+html{font-synthesis-weight:none}
+html body h1,html body h2,html body h3{font-weight:400!important;letter-spacing:-.01em!important}
+html body h1 em,html body h2 em,html body h3 em{font-weight:400!important}
 </style>
 </body>
 </html>
